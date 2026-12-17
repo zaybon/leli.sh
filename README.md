@@ -1,0 +1,54 @@
+# Leli
+
+**Your command deck for SSH and local shells.**
+
+Leli is a native Mac terminal with local shells and SSH tabs. Your servers in a sidebar, tabs that survive a dropped
+connection, tmux you can drive with the mouse, and notes, keys and statistics right next to the terminal.
+
+Website: [leli.sh](https://leli.sh)
+
+## Download
+
+Get the latest **Leli-x.y.z.dmg** from [Releases](https://github.com/zaybon/leli.sh/releases/latest), open it and
+drag Leli to Applications. Leli is signed with a Developer ID and notarized by Apple.
+
+Requires macOS 14 Sonoma or later, on Apple silicon or Intel.
+
+Leli checks for updates once a day (Settings › General) and installs them after checking that the download is
+intact and signed by the same developer.
+
+## Highlights
+
+- **Double-click and you're in, from anywhere.** Saved hosts and every alias from your `~/.ssh/config` in a
+  sidebar. At home Leli connects over your LAN; on the road it can switch to Tailscale by itself.
+- **Your work survives the Wi-Fi.** Every tab can live in its own tmux session on the server: close the laptop,
+  lose the connection, quit the app, and the next connect puts you back where you were.
+- **tmux without the cheat sheet.** Right-click for windows, splits and sessions, each with its shortcut.
+- **Snippets.** Repeated steps as one-click buttons: type, press keys, wait for a prompt, carry on.
+- **Notes for every server** in Markdown, with checklists and copyable code blocks, all searchable.
+- **Split view** with up to four sessions, per-server themes and fonts, eleven built-in themes.
+- **Keys and known hosts** at a glance: create keys, copy them to a server, remove an outdated host key.
+- **Quick connect and ssh:// links.** Type `user@host:port`, or click an `ssh://` link anywhere; Leli can be your
+  default app for them.
+- **Let Claude set it up.** A built-in MCP server lets Claude add hosts, notes and snippets for you. It can't
+  connect to servers or run commands.
+
+## Privacy and security
+
+- **No passwords stored.** Leli runs the system's own `/usr/bin/ssh`; passwords and passphrases go straight to it.
+- **Only public keys are read.** Private keys are left to ssh, and no key is ever changed or deleted.
+- **Your data stays on your Mac** in `~/Library/Application Support/Leli`. No accounts, no analytics, no tracking.
+  The statistics are local and never contain what you type or what a server prints.
+- **The only network requests Leli makes itself** are the daily update check against this repository's releases
+  and, if you switch it on, a reachability check of your hosts' ssh ports.
+
+## Feedback
+
+Found a bug or have an idea? Open an [issue](https://github.com/zaybon/leli.sh/issues).
+
+## Acknowledgements
+
+Leli uses [SwiftTerm](https://github.com/migueldeicaza/SwiftTerm) and color themes by other authors; see
+[Acknowledgements.txt](Acknowledgements.txt) and About › Acknowledgements in the app.
+
+© 2026 Thomas Hodek

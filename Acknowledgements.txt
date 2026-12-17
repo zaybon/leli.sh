@@ -1,0 +1,70 @@
+Leli: Acknowledgements
+
+Leli includes software and color palettes by other authors. Their copyright
+notices and licenses follow. Thank you to all of them.
+
+
+SWIFTTERM (terminal emulation, compiled into the app)
+https://github.com/migueldeicaza/SwiftTerm
+MIT License; its full license text, as shipped with SwiftTerm, is at the end of this file.
+
+
+TERMINAL COLOR THEMES
+
+Solarized Dark, Solarized Light
+  Solarized by Ethan Schoonover, https://github.com/altercation/solarized
+  Copyright (c) 2011 Ethan Schoonover. MIT License (text below).
+
+Nord
+  Nord by Sven Greb, https://github.com/nordtheme/nord
+  Copyright (c) 2016-present Sven Greb <development@svengreb.de> (https://www.svengreb.de).
+  MIT License (text below).
+
+Gruvbox Dark
+  Gruvbox by Pavel Pertsev (morhetz), https://github.com/morhetz/gruvbox
+  MIT License (text below), as declared by the project.
+
+Breeze, Bobby B, Bluloco Dark, Banana Vac
+  From the iTerm2-Color-Schemes collection,
+  https://github.com/mbadolato/iTerm2-Color-Schemes
+  Copyright (c) 2011 to Present Mark Badolato. MIT License (text below).
+  The collection notes that the copyright of each theme belongs to its author:
+  - Bobby B and Banana Vac were created by Mark Badolato.
+  - Breeze is based on the Breeze color scheme of KDE's Konsole (https://kde.org),
+    ported to iTerm by Daniel (nieltg, https://github.com/nieltg).
+  - Bluloco Dark is the Bluloco palette by Umut Topuzoğlu (uloco, https://github.com/uloco).
+    Original: https://github.com/uloco/bluloco-dark-syntax,
+    Copyright (c) 2016 Umut Topuzoğlu, MIT License (text below).
+
+
+THE MIT LICENSE
+(applies to each item above marked "MIT License", with its own copyright line)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+ALSO USED, NOT INCLUDED
+
+- SF Symbols (the interface icons) are Apple's and used under Apple's SF Symbols license.
+- ssh (OpenSSH), tmux and gh are not part of Leli: it runs the copies already on
+  your Mac or server.
+
+
+SWIFTTERM LICENSE (full text)
+

@@ -1,0 +1,21 @@
+# Release notes
+
+## 1.0
+
+The first public release of Leli, a native Mac terminal for SSH and local shells.
+
+- **Hosts in a sidebar.** Saved hosts and every alias from your `~/.ssh/config`, in folders. Double-click to connect,
+  or to jump back to an open tab.
+- **Tabs that survive a dropped connection.** Turn on tmux resume for a host and each tab lives on in its own tmux
+  session on the server.
+- **tmux with the mouse.** Right-click for windows, splits and sessions, each with its shortcut.
+- **LAN first, Tailscale when you're away**, for hosts you mark as Tailscale hosts.
+- **Snippets, Markdown notes, split view** with up to four sessions, per-server themes and fonts.
+- **Keys and known hosts** at a glance.
+- **ssh:// links.** Links like `ssh://admin@server:2222` from a browser, chat or another app open in Leli. A saved
+  host or `~/.ssh/config` alias opens with its own settings, anything else as a quick connect. Settings › General ›
+  "Make Leli the Default" makes Leli the app for these links. Links with a password, or a user or host that would
+  read as an ssh option, are refused.
+- **Let Claude set it up** through the built-in MCP server. It can't connect to servers or run commands.
+- **Updates** come from this repository's releases, checked once a day, and are installed only after the download's
+  checksum and signature check out.
