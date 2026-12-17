@@ -1,5 +1,11 @@
 # Release notes
 
+## 1.0.2
+
+- **Tailscale is turned on again when it's off.** If Tailscale had settings of its own, such as an exit node or
+  accepted routes, Leli couldn't turn it on ("requires mentioning all"). Leli now only switches Tailscale on and leaves
+  every setting as it is.
+
 ## 1.0.1
 
 - **Tailscale hosts connect again when Leli was opened from Finder or the Dock.** Leli couldn't read Tailscale's status
