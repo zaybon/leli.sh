@@ -1,5 +1,11 @@
 # Release notes
 
+## 1.0.1
+
+- **Tailscale hosts connect again when Leli was opened from Finder or the Dock.** Leli couldn't read Tailscale's status
+  then and said "Tailscale didn't start" even though Tailscale was running. Checking whether Tailscale hosts can be
+  reached was affected the same way.
+
 ## 1.0
 
 The first public release of Leli, a native Mac terminal for SSH and local shells.
