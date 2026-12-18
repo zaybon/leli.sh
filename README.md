@@ -33,13 +33,16 @@ intact and signed by the same developer.
 - **Links open in Leli, if you like.** Web links you click in a terminal or in your notes can open in a tab or in a
   panel beside the terminal, chosen per host. Off by default; downloads go to your browser.
 - **Web pages next to your servers.** Save admin pages, dashboards and wikis in the sidebar's folders, with notes.
+  Save a page's login with it, and Leli fills it in after Touch ID.
 - **Let your AI set it up.** A built-in MCP server lets Claude, Codex, OpenCode, Copilot and other MCP clients add
   hosts, notes, snippets and web links for you. It can't connect to servers or run commands.
   [How to connect it](docs/mcp.md).
 
 ## Privacy and security
 
-- **No passwords stored.** Leli runs the system's own `/usr/bin/ssh`; passwords and passphrases go straight to it.
+- **No SSH passwords stored.** Leli runs the system's own `/usr/bin/ssh`; passwords and passphrases go straight to it.
+- **Web logins stay in your keychain.** A login you save with a web link is kept only in your Mac's keychain, on
+  this Mac, and Leli asks for Touch ID or your password each time before filling it in, only on that link's site.
 - **Only public keys are read.** Private keys are left to ssh, and no key is ever changed or deleted.
 - **Your data stays on your Mac** in `~/Library/Application Support/Leli`. No accounts, no analytics, no tracking.
   The statistics are local and never contain what you type or what a server prints.

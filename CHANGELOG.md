@@ -1,5 +1,19 @@
 # Release notes
 
+## 1.3
+
+- **Saved web logins.** A saved web link can keep the login for its page. The user name and password are stored only
+  in your Mac's keychain, on this Mac, and Leli asks for Touch ID or your password each time before it fills them
+  in. Add one in the link's Login section; on the page, the new key button in the browser toolbar fills in the login
+  form. It only works on that link's own site, and asks first on pages that aren't encrypted. Routers and NAS boxes
+  that use the browser's sign-in prompt get "Use Saved Login" and "Save in Leli" there. Deleting a link deletes its
+  login.
+- **Web pages that belong to a server.** A web link can belong to a host, such as its admin page or a dashboard. It's
+  listed in that host's details and right-click menu instead of a folder, opens beside that host's terminal while
+  one is open, and searching for it finds the host. Drag a link onto a host to attach it, or onto a folder to detach
+  it. Your AI tools can attach links too.
+- **Right-click on empty sidebar space** for New Host, New Web Link and Import Hosts.
+
 ## 1.2
 
 - **Web pages in the sidebar.** Save the web pages you use next to your servers, such as a router's admin page, a
