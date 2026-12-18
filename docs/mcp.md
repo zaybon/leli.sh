@@ -1,7 +1,7 @@
 # Connect Leli to your AI tools (MCP)
 
 Leli has an MCP server built in. Connected to an AI tool, it lets the AI list, add and change your saved hosts, write
-host notes, change tmux, Tailscale and look settings, and manage snippets. Changes appear in Leli at once.
+host notes, change tmux, Tailscale and look settings, and manage snippets and saved web links. Changes appear in Leli at once.
 
 **What it can't do:** connect to servers, run snippets, send commands or keystrokes, or change anything in `~/.ssh`
 (config, keys, known_hosts). Settings that would run commands on your Mac or forward credentials (proxy command, extra

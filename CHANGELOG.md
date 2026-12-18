@@ -1,5 +1,16 @@
 # Release notes
 
+## 1.2
+
+- **Web pages in the sidebar.** Save the web pages you use next to your servers, such as a router's admin page, a
+  dashboard or a wiki, in the same folders as your hosts, with notes. Double-click opens one in a web tab, beside the
+  terminal or in your browser; each link chooses. Add them with the + button (hold it) › New Web Link, from a
+  folder's menu, or with the new star in the browser toolbar, which saves the page you're on. Saved links stay out of
+  Recent, Most used and the statistics. Your AI tools can add and list them too.
+- **Fixed: typing in other apps could be blocked after using Leli's browser.** If a page's password field had the
+  cursor when you switched or closed its tab, the Mac's secure keyboard input stayed on until Leli quit. That stopped
+  text expanders and similar tools from typing. Leli now releases it.
+
 ## 1.1
 
 - **Open links in Leli.** Web links you click in Leli, with ⌘-click in a terminal or in your notes, can open right
