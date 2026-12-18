@@ -30,6 +30,8 @@ intact and signed by the same developer.
 - **Keys and known hosts** at a glance: create keys, copy them to a server, remove an outdated host key.
 - **Quick connect and ssh:// links.** Type `user@host:port`, or click an `ssh://` link anywhere; Leli can be your
   default app for them.
+- **Links open in Leli, if you like.** Web links you click in a terminal or in your notes can open in a tab or in a
+  panel beside the terminal, chosen per host. Off by default; downloads go to your browser.
 - **Let your AI set it up.** A built-in MCP server lets Claude, Codex, OpenCode, Copilot and other MCP clients add
   hosts, notes and snippets for you. It can't connect to servers or run commands.
   [How to connect it](docs/mcp.md).
@@ -41,7 +43,8 @@ intact and signed by the same developer.
 - **Your data stays on your Mac** in `~/Library/Application Support/Leli`. No accounts, no analytics, no tracking.
   The statistics are local and never contain what you type or what a server prints.
 - **The only network requests Leli makes itself** are the daily update check against this repository's releases
-  and, if you switch it on, a reachability check of your hosts' ssh ports.
+  and, if you switch it on, a reachability check of your hosts' ssh ports. Leli's browser loads only the pages you
+  open, and Leli keeps no record of them.
 
 ## Feedback
 

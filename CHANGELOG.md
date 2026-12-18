@@ -1,5 +1,13 @@
 # Release notes
 
+## 1.1
+
+- **Open links in Leli.** Web links you click in Leli, with ⌘-click in a terminal or in your notes, can open right
+  inside Leli: in a tab of their own or in a panel beside the terminal. Turn it on in Settings › General › Links and
+  choose tab or panel there; each host can choose differently (Edit Host › Links). The browser has back, forward,
+  reload and Open in Browser, keeps your cookies and logins between launches, and sends downloads to your default
+  browser. Links from other apps still open in your browser as before.
+
 ## 1.0.2
 
 - **Tailscale is turned on again when it's off.** If Tailscale had settings of its own, such as an exit node or
