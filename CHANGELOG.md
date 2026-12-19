@@ -1,5 +1,18 @@
 # Release notes
 
+## 1.5
+
+- **Your servers' vitals, live.** With [Glances](https://github.com/nicolargo/glances) running on a server, the
+  server's details show its CPU, memory, load, disk, network, temperature and GPUs every two seconds, with a chart
+  of the last ten minutes or hour. Add the server's Glances address, user and password in Edit Host › Server
+  metrics and press Test. Leli reads only these numbers, never the list of processes, and only while you look at
+  them. The password is kept in your Mac's keychain, on this Mac.
+- **The key numbers in the status bar.** A terminal connected to such a server shows its CPU, memory, network,
+  temperature and GPU at the bottom; when space is short, CPU and memory.
+- **Release notes and updates from the status bar.** The version at the bottom right now shows its build number
+  and a note when an update is waiting. Click it for the release notes and an update check.
+- **Fix:** web links starting with `http://` that forward to `https://` open again.
+
 ## 1.4
 
 - **Web links have their own part of the sidebar.** Your web links are now under "Web links", below your hosts, in

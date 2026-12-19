@@ -35,6 +35,8 @@ intact and signed by the same developer.
 - **Web pages next to your servers.** Save admin pages, dashboards and wikis in the sidebar's own Web links part,
   in folders, with notes, and keep several open beside the terminal. Save a page's login with it, and Leli fills it
   in after Touch ID.
+- **Your servers' vitals.** With Glances on a server, its details show CPU, memory, load, disk, network,
+  temperature and GPUs live, with a chart of the last hour, and the terminal's status bar shows the key numbers.
 - **Let your AI set it up.** A built-in MCP server lets Claude, Codex, OpenCode, Copilot and other MCP clients add
   hosts, notes, snippets and web links for you. It can't connect to servers or run commands.
   [How to connect it](docs/mcp.md).
@@ -44,12 +46,15 @@ intact and signed by the same developer.
 - **No SSH passwords stored.** Leli runs the system's own `/usr/bin/ssh`; passwords and passphrases go straight to it.
 - **Web logins stay in your keychain.** A login you save with a web link is kept only in your Mac's keychain, on
   this Mac, and Leli asks for Touch ID or your password each time before filling it in, only on that link's site.
+  A server's Glances password is kept in the keychain on this Mac too; Leli reads it without asking, every time it
+  fetches the numbers.
 - **Only public keys are read.** Private keys are left to ssh, and no key is ever changed or deleted.
 - **Your data stays on your Mac** in `~/Library/Application Support/Leli`. No accounts, no analytics, no tracking.
   The statistics are local and never contain what you type or what a server prints.
-- **The only network requests Leli makes itself** are the daily update check against this repository's releases
-  and, if you switch it on, a reachability check of your hosts' ssh ports. Leli's browser loads only the pages you
-  open, and Leli keeps no record of them.
+- **The only network requests Leli makes itself** are the update check against this repository's releases (once a
+  day, and when you ask), the server numbers from the Glances addresses you enter, and, if you switch it on, a
+  reachability check of your hosts' ssh ports. Leli's browser loads only the pages you open, and Leli keeps no
+  record of them.
 
 ## Feedback
 
