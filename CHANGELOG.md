@@ -1,5 +1,15 @@
 # Release notes
 
+## 1.4
+
+- **Web links have their own part of the sidebar.** Your web links are now under "Web links", below your hosts, in
+  folders of their own; host folders hold only hosts. A link that belongs to a host is listed there too, with the
+  host's name next to it, and still shows with its host. Your links keep their folder names. Drag a link onto
+  another folder or use right-click › Move to Folder, and right-click a link folder to rename it.
+- **Several pages beside the terminal.** The panel beside a terminal now keeps a tab for each page instead of
+  replacing the one it shows. Opening a link that's already there brings its tab forward. Close a tab with its × or
+  a middle-click; right-click a tab to move it to a full web tab, open it in your browser or close the other tabs.
+
 ## 1.3
 
 - **Saved web logins.** A saved web link can keep the login for its page. The user name and password are stored only

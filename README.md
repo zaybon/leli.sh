@@ -32,8 +32,9 @@ intact and signed by the same developer.
   default app for them.
 - **Links open in Leli, if you like.** Web links you click in a terminal or in your notes can open in a tab or in a
   panel beside the terminal, chosen per host. Off by default; downloads go to your browser.
-- **Web pages next to your servers.** Save admin pages, dashboards and wikis in the sidebar's folders, with notes.
-  Save a page's login with it, and Leli fills it in after Touch ID.
+- **Web pages next to your servers.** Save admin pages, dashboards and wikis in the sidebar's own Web links part,
+  in folders, with notes, and keep several open beside the terminal. Save a page's login with it, and Leli fills it
+  in after Touch ID.
 - **Let your AI set it up.** A built-in MCP server lets Claude, Codex, OpenCode, Copilot and other MCP clients add
   hosts, notes, snippets and web links for you. It can't connect to servers or run commands.
   [How to connect it](docs/mcp.md).
