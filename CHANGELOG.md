@@ -1,5 +1,21 @@
 # Release notes
 
+## 1.6
+
+- **Back where you left off.** Leli reopens its window at the size and place you left it, on the same screen and in
+  full screen if it was. When you quit or update, it remembers your open tabs: hosts, quick connects, local shells
+  and saved web links, with their split, and tmux hosts go back to their sessions. At the next start it asks
+  whether to reopen them. Choose in Settings › General › Windows and tabs whether it asks, reopens them right away
+  or starts fresh. Leli keeps no page addresses or typed text for this, and forgets the list once you've answered.
+- **Stay signed in.** Some admin pages sign you out every time the browser quits. Turn on "Keep me signed in after
+  Leli quits" in a web link's Login section, and that site's sign-in lasts 30 days, or less if the site says so.
+  Leli only lengthens the site's own sign-in cookie; it never stores its contents anywhere else.
+- **Copying from programs in tmux works on new servers.** When Leli starts tmux on a server itself, programs
+  running in it, such as OpenCode or vim, can now copy to your Mac's clipboard. A tmux you started yourself keeps
+  its own settings.
+- **Fold the server numbers away.** The Server section in a host's details now has an arrow, like Snippets. Folded,
+  Leli stops asking Glances for numbers until you open it again, unless the terminal's status bar shows them.
+
 ## 1.5
 
 - **Your servers' vitals, live.** With [Glances](https://github.com/nicolargo/glances) running on a server, the

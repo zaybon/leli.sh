@@ -37,6 +37,8 @@ intact and signed by the same developer.
   in after Touch ID.
 - **Your servers' vitals.** With Glances on a server, its details show CPU, memory, load, disk, network,
   temperature and GPUs live, with a chart of the last hour, and the terminal's status bar shows the key numbers.
+- **Back where you left off.** The window reopens as you left it, and Leli offers to reopen your last tabs, split
+  and tmux sessions included.
 - **Let your AI set it up.** A built-in MCP server lets Claude, Codex, OpenCode, Copilot and other MCP clients add
   hosts, notes, snippets and web links for you. It can't connect to servers or run commands.
   [How to connect it](docs/mcp.md).
@@ -54,7 +56,7 @@ intact and signed by the same developer.
 - **The only network requests Leli makes itself** are the update check against this repository's releases (once a
   day, and when you ask), the server numbers from the Glances addresses you enter, and, if you switch it on, a
   reachability check of your hosts' ssh ports. Leli's browser loads only the pages you open, and Leli keeps no
-  record of them.
+  record of them. To reopen your last tabs it remembers which saved links were open, never other page addresses.
 
 ## Feedback
 
