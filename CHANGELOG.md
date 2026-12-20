@@ -1,5 +1,15 @@
 # Release notes
 
+## 1.9.3
+
+- **Pages beside a terminal come back too.** When Leli reopens your tabs after a restart or an update, a host's
+  terminal comes back with the saved links that were open beside it, at the width you chose. Workspaces keep them
+  as well. Only saved links come back, never other pages you visited. This starts with the next restart after
+  updating.
+- **Right-click to paste, if you like.** In Settings › General › Keyboard and mouse, set "Right-click in a
+  terminal" to Pastes, and a right-click pastes the clipboard, like ⌘V. Pasting more than one line asks first.
+  Control-click opens the terminal's menu, and Option-right-click still goes to the program, such as tmux.
+
 ## 1.9.2
 
 - **Fix: saved web logins are remembered after Leli restarts.** Until now, after a restart or an update the key
