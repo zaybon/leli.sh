@@ -1,5 +1,11 @@
 # Release notes
 
+## 1.9.1
+
+- **Web panels keep their width.** When you drag the divider between a terminal and the web pages beside it, Leli
+  remembers the width for that host, and its pages open at that width from then on. Other hosts start at the last
+  width you chose. Double-click the divider to go back to the standard width.
+
 ## 1.9
 
 - **See everything you're skipping.** When an update jumps over versions, the update window now shows the notes of
