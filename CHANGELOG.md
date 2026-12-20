@@ -1,5 +1,17 @@
 # Release notes
 
+## 1.7
+
+- **Type into several servers at once.** Turn on Shell › Broadcast Input (⌥⌘B), or click Broadcast in the status
+  bar, and tick the tabs that should get what you type. Whatever you type in a ticked tab, Ctrl-C and arrow keys
+  included, goes to every ticked tab, as if typed in each. Tabs you leave unticked keep what you type to themselves.
+  An orange bar names the ticked tabs and has a Stop button, and ticked terminals get an orange frame. Pasting
+  several lines asks first, and a snippet you start in a ticked tab runs in all of them. A tab that disconnects
+  drops out and stays out after it reconnects. Broadcast is off each time Leli starts, and what you type is never
+  logged.
+- **Fix:** pressing Return in a disconnected tab reconnects it, as the tab says.
+- **Fix:** the Sent figure in a tab's details now counts what you type.
+
 ## 1.6
 
 - **Back where you left off.** Leli reopens its window at the size and place you left it, on the same screen and in
