@@ -1,5 +1,10 @@
 # Release notes
 
+## 1.9
+
+- **See everything you're skipping.** When an update jumps over versions, the update window now shows the notes of
+  each version in between, newest first, not only the newest one's. This shows from the next update on.
+
 ## 1.8
 
 - **Workspaces.** Save the tabs you work with together and open them all again with one shortcut. Choose Shell ›
