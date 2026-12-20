@@ -1,5 +1,15 @@
 # Release notes
 
+## 1.9.2
+
+- **Fix: saved web logins are remembered after Leli restarts.** Until now, after a restart or an update the key
+  icon in a web page's toolbar no longer offered the logins you had saved, and only Add Login was left. Please add
+  your logins once more; from now on they stay. Next to each login Leli now keeps a keychain entry named "Leli web
+  login user" with only the user name, so it can list your logins without asking for Touch ID. The password itself
+  stays behind Touch ID as before.
+- Updating waits a few seconds longer before Leli starts again, so pages you stay signed in to have saved their
+  sign-in first.
+
 ## 1.9.1
 
 - **Web panels keep their width.** When you drag the divider between a terminal and the web pages beside it, Leli
