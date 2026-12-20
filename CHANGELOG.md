@@ -1,5 +1,15 @@
 # Release notes
 
+## 1.8
+
+- **Workspaces.** Save the tabs you work with together and open them all again with one shortcut. Choose Shell ›
+  Workspaces › Save Tabs as Workspace…, give it a name and tick the tabs: hosts, quick connects, local shells and
+  saved web links, with their split, and tmux hosts go back to the same tmux session. Open a workspace from the
+  Shell menu (⌃⌘1 to ⌃⌘9 for the first nine), the Dock or the menu bar icon. Tabs that are already open are used
+  instead of being opened twice, unless you turn that off. Manage Workspaces… renames, reorders and deletes them,
+  and the "Reopen your tabs?" question at launch can save last time's tabs as a workspace. A workspace keeps only
+  what's needed to open its tabs again, never what you type or the pages you visit.
+
 ## 1.7
 
 - **Type into several servers at once.** Turn on Shell › Broadcast Input (⌥⌘B), or click Broadcast in the status

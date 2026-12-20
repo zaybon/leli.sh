@@ -39,6 +39,7 @@ intact and signed by the same developer.
   temperature and GPUs live, with a chart of the last hour, and the terminal's status bar shows the key numbers.
 - **Back where you left off.** The window reopens as you left it, and Leli offers to reopen your last tabs, split
   and tmux sessions included.
+- **Workspaces.** Save a set of tabs, split and tmux sessions included, and open them all again with ⌃⌘1.
 - **Type into several servers at once.** Tick the tabs, and what you type in one goes to all of them; pasting
   several lines asks first.
 - **Let your AI set it up.** A built-in MCP server lets Claude, Codex, OpenCode, Copilot and other MCP clients add
