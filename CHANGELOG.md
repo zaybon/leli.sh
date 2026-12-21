@@ -1,5 +1,12 @@
 # Release notes
 
+## 1.9.4
+
+- **X11 forwarding that works with XQuartz.** In Edit Host › SSH options, X11 forwarding is now Off, On (ssh -X)
+  or Trusted (ssh -Y), for programs that need full access to the X server. With XQuartz installed, Leli tells ssh
+  where XQuartz keeps xauth, which macOS's ssh doesn't find on its own, so the server's windows open on your Mac
+  without extra options. The editor says when XQuartz isn't installed yet.
+
 ## 1.9.3
 
 - **Pages beside a terminal come back too.** When Leli reopens your tabs after a restart or an update, a host's
