@@ -1,5 +1,22 @@
 # Release notes
 
+## 1.9.6
+
+- **Light and dark mode.** Settings › Appearance › Appearance sets Leli to System, Light or Dark. System follows
+  your Mac as it switches between light and dark. With "Match the appearance" on, terminals use a light theme in
+  light mode and a dark theme in dark mode, and open terminals switch at once. The new Leli Light theme is the
+  light one to start with. Your current theme becomes the dark one, so nothing changes in dark mode. A host with a
+  theme of its own keeps it.
+- **Web pages follow along, or keep a mode of their own.** Pages that support light and dark mode follow Leli's
+  appearance. To keep a site always light or always dark, choose Page appearance in Edit Web Link. Sites with a
+  theme setting of their own keep using it.
+- **A web link's servers in its details.** A saved web link's details now show the host it belongs to, with
+  Connect or Show, plus any other saved hosts at the same address, so you can attach the page to its server in one
+  click.
+- **Fix: saved web logins no longer disappear after an update.** The logins were still saved, but Leli sometimes
+  didn't see them after an update. It now looks again whenever you come back to Leli and when you open the key's
+  menu. Your saved logins should show again without adding them once more.
+
 ## 1.9.5
 
 - **Open web links in Leli from other apps.** Leli now tells macOS that it can open web links, so link routers
