@@ -1,5 +1,18 @@
 # Release notes
 
+## 1.9.8
+
+- **Accepted certificates are remembered.** When a page's certificate isn't trusted by your Mac (self-signed
+  routers, NAS, server management boards, a hypervisor's own certificate) and you choose Continue Anyway, Leli now
+  remembers that exact certificate for that server. The page opens without asking after a restart. If the server
+  later shows a different certificate, Leli asks again and tells you it changed, with the date you accepted the
+  earlier one. The question shows the certificate's name and fingerprint. Settings › General › Accepted
+  certificates lists them, and Forget lets you be asked again.
+- **Fix: one question at a time after a restart.** When several restored web pages needed an answer (a
+  certificate, a sign-in, a page's alert), they all asked at once and the dialogs piled up. Now they ask one after
+  another, and a page in a tab behind asks only when you bring its tab to the front. Cancel is also no longer asked
+  twice.
+
 ## 1.9.7
 
 - **Fix: a clean screen after a dropped connection.** When the connection dropped while a full-screen program was
