@@ -1,5 +1,15 @@
 # Release notes
 
+## 1.9.7
+
+- **Fix: a clean screen after a dropped connection.** When the connection dropped while a full-screen program was
+  running on the server (an editor, a monitor, a chat tool), its last screen stayed behind, and resizing the window
+  or moving it to another display cut it into pieces. Leli now returns to the normal screen when a session ends, so
+  the text reflows as it should. ssh's own last messages, such as why the connection closed, are shown again above
+  the "Disconnected" line.
+- **Fix: a new theme shows at once.** Changing a terminal's theme sometimes only showed after you resized the
+  window or moved the split. The terminal now repaints right away.
+
 ## 1.9.6
 
 - **Light and dark mode.** Settings › Appearance › Appearance sets Leli to System, Light or Dark. System follows
