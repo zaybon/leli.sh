@@ -1,5 +1,12 @@
 # Release notes
 
+## 1.9.5
+
+- **Open web links in Leli from other apps.** Leli now tells macOS that it can open web links, so link routers
+  and browser pickers list it as a choice. A link sent to Leli opens as a web tab. Leli never makes itself your
+  default browser. If a link Leli passes on, such as a download, is sent straight back to it, Leli opens it in
+  another browser instead, so it can't go round in circles.
+
 ## 1.9.4
 
 - **X11 forwarding that works with XQuartz.** In Edit Host › SSH options, X11 forwarding is now Off, On (ssh -X)
