@@ -14,7 +14,7 @@ drag Leli to Applications. Leli is signed with a Developer ID and notarized by A
 
 Requires macOS 14 Sonoma or later, on Apple silicon or Intel.
 
-Leli checks for updates once a day (Settings › General) and installs them after checking that the download is
+Leli checks for updates once a day (Settings › Software Update) and installs them after checking that the download is
 intact and signed by the same developer.
 
 ## Highlights

@@ -1,5 +1,18 @@
 # Release notes
 
+## 2.0
+
+- **Settings you already know your way around.** The Settings window now looks and works like macOS System Settings:
+  pages in a sidebar, one topic per page, back and forward in the title bar. All your settings keep their values.
+- **Search in Settings.** Type what you're looking for, such as "right-click" or "font", and Leli shows the page and the
+  setting on it.
+- **Your numbers have their own page.** Sessions, time connected and streak are now under Statistics & Data, next to
+  the folder where Leli keeps its files.
+
+Some settings have a new place: opening and sorting hosts are under Hosts & Sidebar, keyboard, mouse and scrollback
+under Terminal, links and accepted certificates under Web Links, ssh:// links under SSH, and updates under Software
+Update.
+
 ## 1.9.9
 
 - **VNC and RDP hosts.** Save a machine's screen next to your servers: New Host, then Type. A double-click opens it in
