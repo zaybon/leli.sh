@@ -24,6 +24,8 @@ intact and signed by the same developer.
 - **Your work survives the Wi-Fi.** Every tab can live in its own tmux session on the server: close the laptop,
   lose the connection, quit the app, and the next connect puts you back where you were.
 - **tmux without the cheat sheet.** Right-click for windows, splits and sessions, each with its shortcut.
+- **Screens too.** Save VNC and RDP machines next to your servers; they open in Screen Sharing or Windows App,
+  through an SSH tunnel if you like.
 - **Snippets.** Repeated steps as one-click buttons: type, press keys, wait for a prompt, carry on.
 - **Notes for every server** in Markdown, with checklists and copyable code blocks, all searchable.
 - **Split view** with up to four sessions, per-server themes and fonts, eleven built-in themes.
@@ -57,8 +59,9 @@ intact and signed by the same developer.
 - **Your data stays on your Mac** in `~/Library/Application Support/Leli`. No accounts, no analytics, no tracking.
   The statistics are local and never contain what you type or what a server prints.
 - **The only network requests Leli makes itself** are the update check against this repository's releases (once a
-  day, and when you ask), the server numbers from the Glances addresses you enter, and, if you switch it on, a
-  reachability check of your hosts' ssh ports. Leli's browser loads only the pages you open, and Leli keeps no
+  day, and when you ask), the server numbers from the Glances addresses you enter, and reachability checks of your
+  hosts' ssh, VNC and RDP ports: for a host whose details you open, and for all of them at launch if you switch that
+  on. Leli's browser loads only the pages you open, and Leli keeps no
   record of them. To reopen your last tabs it remembers which saved links were open, never other page addresses.
 
 ## Feedback

@@ -1,5 +1,23 @@
 # Release notes
 
+## 1.9.9
+
+- **VNC and RDP hosts.** Save a machine's screen next to your servers: New Host, then Type. A double-click opens it in
+  Screen Sharing (VNC) or Windows App (RDP), or in another app you choose in Settings › General › Screens. If the
+  machine is only reachable through one of your servers, choose that server as its SSH tunnel: Leli opens the tunnel in
+  a tab, then the screen, and closing the tab closes the tunnel. The app that shows the screen asks for the password;
+  Leli passes on only the address and user name.
+- **Sort the sidebar by hand.** Right-click a folder and choose Sort › By Hand, or use Settings › General › Sidebar.
+  Then drag hosts, web links and folders where you want them, also straight into a place in another folder. The Hosts
+  menu follows. By Name stays the default.
+- **Copy a public key to a server from the sidebar.** Right-click a host and choose Copy Public Key to Host, or use
+  the details panel. The server asks for its password in a new tab, and from then on you log in with the key.
+- **Fold arrows are easier to see** in the sidebar and the details panel, above all in dark mode.
+- **Fix: copying a key without its private half.** Copying a public key whose private key isn't on this Mac (it may be
+  on a hardware key or in a password manager) stopped with an error.
+- **Fix: reachability after an edit.** Changing a host's address now checks the new address right away instead of
+  showing the old result.
+
 ## 1.9.8
 
 - **Accepted certificates are remembered.** When a page's certificate isn't trusted by your Mac (self-signed
