@@ -25,7 +25,7 @@ intact and signed by the same developer.
   lose the connection, quit the app, and the next connect puts you back where you were.
 - **tmux without the cheat sheet.** Right-click for windows, splits and sessions, each with its shortcut.
 - **Screens too.** Save VNC and RDP machines next to your servers; they open in Screen Sharing or Windows App,
-  through an SSH tunnel if you like.
+  through an SSH tunnel if you like. VNC screens can also open in a tab, with copy and paste both ways.
 - **Snippets.** Repeated steps as one-click buttons: type, press keys, wait for a prompt, carry on.
 - **Notes for every server** in Markdown, with checklists and copyable code blocks, all searchable.
 - **Split view** with up to four sessions, per-server themes and fonts, eleven built-in themes.
@@ -36,7 +36,7 @@ intact and signed by the same developer.
   panel beside the terminal, chosen per host. Off by default; downloads go to your browser.
 - **Web pages next to your servers.** Save admin pages, dashboards and wikis in the sidebar's own Web links part,
   in folders, with notes, and keep several open beside the terminal. Save a page's login with it, and Leli fills it
-  in after Touch ID.
+  in after Touch ID. Away from home, a page can open through Tailscale, at the same address or one of its own.
 - **Your servers' vitals.** With Glances on a server, its details show CPU, memory, load, disk, network,
   temperature and GPUs live, with a chart of the last hour, and the terminal's status bar shows the key numbers.
 - **Back where you left off.** The window reopens as you left it, and Leli offers to reopen your last tabs, split
@@ -51,6 +51,10 @@ intact and signed by the same developer.
 ## Privacy and security
 
 - **No SSH passwords stored.** Leli runs the system's own `/usr/bin/ssh`; passwords and passphrases go straight to it.
+- **Screen passwords aren't stored either.** A VNC screen in a tab asks for its password at every connection, hands it
+  to the server and forgets it. VNC itself isn't encrypted, so use an SSH tunnel outside a network you trust. Copied
+  text is shared with the server only while its screen has the keyboard, and never what a password manager marks as
+  secret.
 - **Web logins stay in your keychain.** A login you save with a web link is kept only in your Mac's keychain, on
   this Mac, and Leli asks for Touch ID or your password each time before filling it in, only on that link's site.
   A server's Glances password is kept in the keychain on this Mac too; Leli reads it without asking, every time it
@@ -61,8 +65,9 @@ intact and signed by the same developer.
 - **The only network requests Leli makes itself** are the update check against this repository's releases (once a
   day, and when you ask), the server numbers from the Glances addresses you enter, and reachability checks of your
   hosts' ssh, VNC and RDP ports: for a host whose details you open, and for all of them at launch if you switch that
-  on. Leli's browser loads only the pages you open, and Leli keeps no
-  record of them. To reopen your last tabs it remembers which saved links were open, never other page addresses.
+  on. When you open a web link that may use Tailscale, Leli also checks whether its server answers. Leli's browser
+  loads only the pages you open, and Leli keeps no record of them. To reopen your last tabs it remembers which saved
+  links were open, never other page addresses.
 
 ## Feedback
 
@@ -70,7 +75,24 @@ Found a bug or have an idea? Open an [issue](https://github.com/zaybon/leli.sh/i
 
 ## Acknowledgements
 
-Leli uses [SwiftTerm](https://github.com/migueldeicaza/SwiftTerm) and color themes by other authors; see
-[Acknowledgements.txt](Acknowledgements.txt) and About › Acknowledgements in the app.
+Leli stands on the work of other people. Thank you to:
+
+- [SwiftTerm](https://github.com/migueldeicaza/SwiftTerm) by Miguel de Icaza and contributors, the terminal inside
+  Leli, and the projects it builds on: [xterm.js](https://github.com/xtermjs/xterm.js),
+  [libsixel](https://github.com/saitoha/libsixel) and
+  [Powerline Extra Symbols](https://github.com/ryanoasis/powerline-extra-symbols)
+- [RoyalVNCKit](https://github.com/royalapplications/royalvnc) by Royal Apps, which draws VNC screens, with
+  [CryptoSwift](https://github.com/krzyzanowskim/CryptoSwift) and D3DES by Richard Outerbridge. This product includes
+  software developed by the "Marcin Krzyzanowski" (http://krzyzanowskim.com/).
+- the makers of the color themes: [Solarized](https://github.com/altercation/solarized),
+  [Nord](https://github.com/nordtheme/nord), [Gruvbox](https://github.com/morhetz/gruvbox),
+  [Bluloco](https://github.com/uloco/bluloco-dark-syntax), [Breeze](https://kde.org) and the
+  [iTerm2 Color Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes)
+- the tools Leli works with: [OpenSSH](https://www.openssh.com), [tmux](https://github.com/tmux/tmux),
+  [Tailscale](https://github.com/tailscale/tailscale), [Glances](https://github.com/nicolargo/glances),
+  [XQuartz](https://www.xquartz.org), [zlib](https://zlib.net) and the [Model Context Protocol](https://modelcontextprotocol.io)
+
+Names, licenses and links are in [Acknowledgements.txt](Acknowledgements.txt) and in the app: Settings › About ›
+Acknowledgements.
 
 © 2026 Thomas Hodek

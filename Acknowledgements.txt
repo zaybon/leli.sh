@@ -1,12 +1,57 @@
 Leli: Acknowledgements
 
-Leli includes software and color palettes by other authors. Their copyright
-notices and licenses follow. Thank you to all of them.
+Leli stands on the work of other people. This file names them, with the
+copyright notices and licenses of everything the app includes. Thank you to all
+of them.
 
 
 SWIFTTERM (terminal emulation, compiled into the app)
 https://github.com/migueldeicaza/SwiftTerm
+By Miguel de Icaza and contributors.
 MIT License; its full license text, as shipped with SwiftTerm, is at the end of this file.
+
+SwiftTerm itself contains work by others:
+- xterm.js, https://github.com/xtermjs/xterm.js (its terminal engine and search
+  started from it). Copyright (c) 2017-2019, The xterm.js authors;
+  Copyright (c) 2014-2016, SourceLair Private Company;
+  Copyright (c) 2012-2013, Christopher Jeffrey. MIT License.
+- libsixel, https://github.com/saitoha/libsixel (color conversion for Sixel images).
+  Copyright (c) 2014-2016 Hayaki Saito. MIT License (text below).
+- Powerline Extra Symbols, https://github.com/ryanoasis/powerline-extra-symbols
+  (the flame symbol). Copyright (c) 2016 Ryan L McIntyre. MIT License.
+- Its terminal description (terminfo) follows Ghostty's by Mitchell Hashimoto and
+  contributors, https://github.com/ghostty-org/ghostty, and its 256-color palette
+  a write-up by Jake Stewart.
+
+
+VNC SCREENS (compiled into the app)
+
+RoyalVNCKit, https://github.com/royalapplications/royalvnc
+  By Royal Apps. Copyright (c) 2025 Royal Apps. MIT License (text below).
+  Leli includes a changed version: faster pictures, a Mac's own screen sharing
+  server, the clipboard, and keyboard handling.
+
+CryptoSwift, https://github.com/krzyzanowskim/CryptoSwift
+  By Marcin Krzyżanowski; the version RoyalVNCKit uses.
+  This product includes software developed by the "Marcin Krzyzanowski"
+  (http://krzyzanowskim.com/). Its license:
+
+  Copyright (C) 2014-3099 Marcin Krzyżanowski <marcin.krzyzanowski@gmail.com>
+  This software is provided 'as-is', without any express or implied warranty.
+
+  In no event will the authors be held liable for any damages arising from the use of this software.
+
+  Permission is granted to anyone to use this software for any purpose,including commercial applications, and to alter it and redistribute it freely, subject to the following restrictions:
+
+  - The origin of this software must not be misrepresented; you must not claim that you wrote the original software. If you use this software in a product, an acknowledgment in the product documentation is required.
+  - Altered source versions must be plainly marked as such, and must not be misrepresented as being the original software.
+  - This notice may not be removed or altered from any source or binary distribution.
+  - Redistributions of any form whatsoever must retain the following acknowledgment: 'This product includes software developed by the "Marcin Krzyzanowski" (http://krzyzanowskim.com/).'
+
+D3DES (V5.09), part of RoyalVNCKit
+  A portable, public domain, version of the Data Encryption Standard.
+  Copyright (c) 1988,1989,1990,1991,1992 by Richard Outerbridge.
+  Changes for VNC: Copyright (C) 1998 Olivetti & Oracle Research Laboratory.
 
 
 TERMINAL COLOR THEMES
@@ -25,7 +70,7 @@ Gruvbox Dark
   MIT License (text below), as declared by the project.
 
 Breeze, Bobby B, Bluloco Dark, Banana Vac
-  From the iTerm2-Color-Schemes collection,
+  From the iTerm2 Color Schemes collection,
   https://github.com/mbadolato/iTerm2-Color-Schemes
   Copyright (c) 2011 to Present Mark Badolato. MIT License (text below).
   The collection notes that the copyright of each theme belongs to its author:
@@ -59,11 +104,30 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-ALSO USED, NOT INCLUDED
+WORKS WITH, NOT INCLUDED
+(Leli runs or talks to the copies already on your Mac or server)
 
+- OpenSSH, https://www.openssh.com, by the OpenBSD project, Tatu Ylonen and many
+  others: every SSH connection, tunnel and key.
+- tmux, https://github.com/tmux/tmux, by Nicholas Marriott and contributors:
+  sessions that keep running on the server.
+- Tailscale, https://github.com/tailscale/tailscale, by Tailscale Inc. and
+  contributors: reaching hosts away from their network.
+- Glances, https://github.com/nicolargo/glances, by Nicolas Hennion and
+  contributors: the server numbers in the details panel.
+- XQuartz, https://www.xquartz.org, by the XQuartz project and X.Org: windows of
+  X11 programs from a server.
+- zlib, https://zlib.net, by Jean-loup Gailly and Mark Adler: unpacks the picture of
+  a VNC screen (macOS's own copy).
+- Model Context Protocol, https://modelcontextprotocol.io, by Anthropic and
+  contributors: how Claude and other assistants talk to Leli.
+
+
+MADE WITH
+
+- Swift, https://www.swift.org, by Apple and the Swift community.
+- WebKit, https://webkit.org, by Apple and the WebKit community: Leli's browser.
 - SF Symbols (the interface icons) are Apple's and used under Apple's SF Symbols license.
-- ssh (OpenSSH), tmux and gh are not part of Leli: it runs the copies already on
-  your Mac or server.
 
 
 SWIFTTERM LICENSE (full text)

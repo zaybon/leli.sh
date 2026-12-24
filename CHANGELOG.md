@@ -1,5 +1,25 @@
 # Release notes
 
+## 2.1
+
+- **VNC screens in a tab.** Choose Settings › Screens › Open VNC hosts in: Leli, in a tab, and a VNC host opens beside
+  your terminals instead of in Screen Sharing. Copy and paste work both ways, and if the connection drops, Reconnect
+  brings it back, through its SSH tunnel if it has one. Leli asks for the screen's password at every connection and
+  never stores it. Screen Sharing stays the default.
+- **Web links over Tailscale.** Like your servers, a web link can now connect directly, directly and then through
+  Tailscale, or only through Tailscale: Edit Web Link › Connect. The page keeps its address, so its certificate, your
+  sign-in and a saved login keep working away from home. The page's toolbar shows when it came via Tailscale.
+- **A second address for Tailscale.** If a page has a better address in your tailnet, such as
+  `https://nas.your-tailnet.ts.net`, enter it in the same place. It stays one entry in the sidebar, and a saved login
+  counts for both addresses.
+- **New Web Link is easier to find.** The + in the toolbar now opens a menu with New Host and New Web Link. ⌘N still
+  opens New Host directly.
+- **Thank you to everyone Leli builds on.** Settings › About › Acknowledgements now lists the people and projects, what
+  each one is for, and its license.
+- **Fix: reloading a page that couldn't be opened** now asks for the page again.
+- **Fix: an empty terminal after splitting the window.** The session that was already open could disappear until you
+  clicked its tab.
+
 ## 2.0
 
 - **Settings you already know your way around.** The Settings window now looks and works like macOS System Settings:
