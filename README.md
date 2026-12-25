@@ -41,6 +41,8 @@ intact and signed by the same developer.
   temperature and GPUs live, with a chart of the last hour, and the terminal's status bar shows the key numbers.
 - **Back where you left off.** The window reopens as you left it, and Leli offers to reopen your last tabs, split
   and tmux sessions included.
+- **Statistics for the curious.** Sessions, time and data per host, and a Nerd Stats page with the half-life of your
+  connections and a guess at the host you'll open next. Worked out on your Mac, and it stays there.
 - **Workspaces.** Save a set of tabs, split and tmux sessions included, and open them all again with ⌃⌘1.
 - **Type into several servers at once.** Tick the tabs, and what you type in one goes to all of them; pasting
   several lines asks first.

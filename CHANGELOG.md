@@ -1,5 +1,18 @@
 # Release notes
 
+## 2.2
+
+- **Nerd Stats.** A new page in Statistics (⌥⌘S) looks at your SSH connections the scientific way: their half-life,
+  your rhythm around the clock, how many nines your connections reach, which host you'll probably open next, and your
+  output measured in punch cards. Every chart says how to read it. Leli works all of it out on your Mac from the
+  statistics it already had and records nothing new.
+- **Stay signed in with one click.** On a saved web link's page, click the key in the toolbar and tick Keep Me Signed
+  In. You stay signed in after Leli quits, for every link to that site, and you don't need a saved login. Until now
+  this was only in Edit Web Link.
+- **Fix: programs in the terminal follow light and dark.** When your Mac switched, a program that picks its
+  own colors, such as Neovim, could keep the old ones until you resized the window. Leli now tells programs about the
+  switch, so they can follow right away. Inside tmux this needs tmux 3.6 or later.
+
 ## 2.1
 
 - **VNC screens in a tab.** Choose Settings › Screens › Open VNC hosts in: Leli, in a tab, and a VNC host opens beside
