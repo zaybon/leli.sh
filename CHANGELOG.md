@@ -1,5 +1,17 @@
 # Release notes
 
+## 2.5
+
+- **Files on your servers.** Choose Open SFTP in a server's right-click menu, or press ⌥⌘F, and its files open beside the
+  terminal or in a tab. Your Mac is on the left and the server on the right: drag files and folders across, or use the arrows
+  between them. Dragging from and to the Finder works too, and you choose the folder your Mac's side starts in. Make
+  folders, rename and delete; Leli always asks before it deletes, because servers have no Bin. If a name is already taken,
+  you choose: replace it, keep both or skip.
+- **Fast with many files.** Leli copies many files at once and shows how far it is: files done, speed and time left. The list of
+  transfers stays until you clear it. A log shows every file with its time, size, speed and any problem; search it or save it.
+- **It uses the login you already have.** Files travel over ssh (SFTP) with the host's own keys, jump hosts and Tailscale
+  route, and nothing is installed on the server. If ssh needs a password, it asks in a tab, and Leli doesn't store it.
+
 ## 2.4
 
 - **SSH tunnels you can see.** Window › SSH Tunnels (⌥⌘T) draws your tunnel: your Mac, the server and the service. Reach

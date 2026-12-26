@@ -28,6 +28,8 @@ intact and signed by the same developer.
   through an SSH tunnel if you like. VNC screens can also open in a tab, with copy and paste both ways.
 - **SSH tunnels you can see.** Draw a tunnel from your Mac through a server to a service. Leli lists what's running on the
   server, Docker containers included, and suggests a free port. A web link can start its tunnel before the page opens.
+- **Files beside the terminal.** Your Mac's files and the server's, side by side: drag them across, rename and
+  delete. It runs over the ssh login you already have, with nothing to install on the server.
 - **See which AI agent needs you.** Claude Code and other programs that report their status get a mark on their tab:
   working, waiting for you, done or failed.
 - **Snippets.** Search and run your saved commands and scripts with ⇧⌘P. Leli checks that a snippet fits the server's
@@ -67,6 +69,9 @@ intact and signed by the same developer.
   this Mac, and Leli asks for Touch ID or your password each time before filling it in, only on that link's site.
   A server's Glances password is kept in the keychain on this Mac too; Leli reads it without asking, every time it
   fetches the numbers. If you use Write with AI, its API key is kept there the same way.
+- **Files go straight between your Mac and your server** over ssh. Leli stores no file names or folders,
+  apart from the start folder you choose for your Mac's side. The transfer log is gone when you close it, unless you save it. Leli
+  deletes something on a server only after you confirm it.
 - **Only public keys are read.** Private keys are left to ssh, and no key is ever changed or deleted.
 - **Your data stays on your Mac** in `~/Library/Application Support/Leli`. No accounts, no analytics, no tracking.
   The statistics are local and never contain what you type or what a server prints.
