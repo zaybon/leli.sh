@@ -1,5 +1,30 @@
 # Release notes
 
+## 2.3
+
+- **Run a snippet from anywhere.** Press ⇧⌘P, or right-click in the terminal and choose Run Snippet…, and search all
+  your snippets. Return runs one, ⌥Return only types it. The details panel now shows just your starred snippets, with
+  the search one click away.
+- **Snippets are scripts now.** Write several lines in one text field, and Leli runs them together and shows whether
+  they worked. Snippets that press keys or wait for a prompt still work as before.
+- **Server Setup.** Mark the snippets you run once per server, and the details panel lists them for each host: done,
+  failed or still to run. Tick several to run them in a row; Leli stops at the first error.
+- **The right snippet for the right system.** Say whether a snippet is for Mac, Linux or Windows. Leli hides those for
+  another system and checks the server before it runs one.
+- **Write with AI, if you like.** Say what a snippet should do, and an AI writes the script for you to read, change and
+  save. Choose the service in Settings › AI: Claude, OpenAI, a model on your own Mac with Ollama or LM Studio, or
+  another compatible address, with your own key. It's off until you choose one, and nothing it writes runs by itself.
+- **More in the terminal's right-click menu.** Copy Public Key to Host is there too, and local tabs get the tmux entries
+  when tmux is installed on your Mac. If a key is already on the server, Leli says so and copies nothing.
+- **Paste with the middle mouse button.** Turn it on in Settings › Terminal. As with right-click paste, several lines
+  ask first.
+- **One login per site.** Web links to the same site now share one saved login, so you see one entry instead of several.
+  If you saved two different ones, Leli asks which to use.
+- **Fix: copying a key when you have many keys.** With many keys in an agent such as 1Password, a server could hang up
+  with "Too many authentication failures" before it asked for your password, and the key was never copied. That works
+  now, a failed copy tells you why, and Leli explains this message when it stops you from logging in.
+- **Fix: a green area that stayed over the terminal** when you dragged files across the window.
+
 ## 2.2
 
 - **Nerd Stats.** A new page in Statistics (⌥⌘S) looks at your SSH connections the scientific way: their half-life,

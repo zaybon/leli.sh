@@ -26,7 +26,9 @@ intact and signed by the same developer.
 - **tmux without the cheat sheet.** Right-click for windows, splits and sessions, each with its shortcut.
 - **Screens too.** Save VNC and RDP machines next to your servers; they open in Screen Sharing or Windows App,
   through an SSH tunnel if you like. VNC screens can also open in a tab, with copy and paste both ways.
-- **Snippets.** Repeated steps as one-click buttons: type, press keys, wait for a prompt, carry on.
+- **Snippets.** Search and run your saved commands and scripts with ⇧⌘P. Leli checks that a snippet fits the server's
+  system, and keeps track of which setup scripts already ran on which server. If you like, an AI of your choice writes
+  the script and you read it first.
 - **Notes for every server** in Markdown, with checklists and copyable code blocks, all searchable.
 - **Split view** with up to four sessions, per-server themes and fonts, eleven built-in themes.
 - **Keys and known hosts** at a glance: create keys, copy them to a server, remove an outdated host key.
@@ -60,16 +62,19 @@ intact and signed by the same developer.
 - **Web logins stay in your keychain.** A login you save with a web link is kept only in your Mac's keychain, on
   this Mac, and Leli asks for Touch ID or your password each time before filling it in, only on that link's site.
   A server's Glances password is kept in the keychain on this Mac too; Leli reads it without asking, every time it
-  fetches the numbers.
+  fetches the numbers. If you use Write with AI, its API key is kept there the same way.
 - **Only public keys are read.** Private keys are left to ssh, and no key is ever changed or deleted.
 - **Your data stays on your Mac** in `~/Library/Application Support/Leli`. No accounts, no analytics, no tracking.
   The statistics are local and never contain what you type or what a server prints.
 - **The only network requests Leli makes itself** are the update check against this repository's releases (once a
   day, and when you ask), the server numbers from the Glances addresses you enter, and reachability checks of your
   hosts' ssh, VNC and RDP ports: for a host whose details you open, and for all of them at launch if you switch that
-  on. When you open a web link that may use Tailscale, Leli also checks whether its server answers. Leli's browser
-  loads only the pages you open, and Leli keeps no record of them. To reopen your last tabs it remembers which saved
-  links were open, never other page addresses.
+  on. When you open a web link that may use Tailscale, Leli also checks whether its server answers. If you set up Write
+  with AI, Leli contacts the service you chose, and only when you press Write, Change, Load List or Test. It sends what
+  you typed there, the systems the snippet is for and the script you want changed, never host names, notes or anything
+  from a terminal. What the service keeps is up to the service. Leli's browser loads only the pages you open, and Leli
+  keeps no record of them. To reopen your last tabs it remembers which saved links were open, never other page
+  addresses.
 
 ## Feedback
 
