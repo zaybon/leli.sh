@@ -1,5 +1,23 @@
 # Release notes
 
+## 2.4
+
+- **SSH tunnels you can see.** Window › SSH Tunnels (⌥⌘T) draws your tunnel: your Mac, the server and the service. Reach
+  a database or admin page only the server can reach, share something from your Mac, or browse through the server. Leli
+  saves your tunnels, and one click starts them. They run in the background; a tab appears only when ssh asks for
+  something or a tunnel fails.
+- **Find Services.** Leli lists what's running on your server, Docker containers included. Click one, and the tunnel is
+  filled in, with a free port on your Mac that no other tunnel uses. It works with Linux and Mac servers, looks only when
+  you click, and changes nothing there.
+- **Web links that start their tunnel.** Save a tunnel's page as a web link, and opening the link starts the tunnel first
+  and then shows the page. The link's details show whether the page comes through the tunnel.
+- **See which AI agent needs you.** Claude Code and other programs that report their status get a mark on their tab and
+  beside their host: working, waiting for you, done or failed. Leli can notify you when one starts to wait, and ⌥⌘J takes
+  you to it. In Claude Code this needs version 2.1.295 or later. Inside tmux it needs tmux 3.9, which isn't out yet.
+- **Double-click marks the whole string.** `user@host`, `nginx:1.27` and `--name=value` are each marked in one go, also
+  inside tmux. To leave the double-click to tmux or another program, hold Option, or turn it off in Settings ›
+  Terminal.
+
 ## 2.3
 
 - **Run a snippet from anywhere.** Press ⇧⌘P, or right-click in the terminal and choose Run Snippet…, and search all

@@ -26,6 +26,10 @@ intact and signed by the same developer.
 - **tmux without the cheat sheet.** Right-click for windows, splits and sessions, each with its shortcut.
 - **Screens too.** Save VNC and RDP machines next to your servers; they open in Screen Sharing or Windows App,
   through an SSH tunnel if you like. VNC screens can also open in a tab, with copy and paste both ways.
+- **SSH tunnels you can see.** Draw a tunnel from your Mac through a server to a service. Leli lists what's running on the
+  server, Docker containers included, and suggests a free port. A web link can start its tunnel before the page opens.
+- **See which AI agent needs you.** Claude Code and other programs that report their status get a mark on their tab:
+  working, waiting for you, done or failed.
 - **Snippets.** Search and run your saved commands and scripts with ⇧⌘P. Leli checks that a snippet fits the server's
   system, and keeps track of which setup scripts already ran on which server. If you like, an AI of your choice writes
   the script and you read it first.
@@ -69,7 +73,8 @@ intact and signed by the same developer.
 - **The only network requests Leli makes itself** are the update check against this repository's releases (once a
   day, and when you ask), the server numbers from the Glances addresses you enter, and reachability checks of your
   hosts' ssh, VNC and RDP ports: for a host whose details you open, and for all of them at launch if you switch that
-  on. When you open a web link that may use Tailscale, Leli also checks whether its server answers. If you set up Write
+  on. Find Services in SSH Tunnels asks your server over ssh what's running there, only when you click it, and saves
+  nothing. When you open a web link that may use Tailscale, Leli also checks whether its server answers. If you set up Write
   with AI, Leli contacts the service you chose, and only when you press Write, Change, Load List or Test. It sends what
   you typed there, the systems the snippet is for and the script you want changed, never host names, notes or anything
   from a terminal. What the service keeps is up to the service. Leli's browser loads only the pages you open, and Leli
