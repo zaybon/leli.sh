@@ -1,5 +1,22 @@
 # Release notes
 
+## 2.6
+
+- **Edit a server's files in your Mac apps.** Double-click a file on the server and it opens in an app on your Mac; every
+  time you save, Leli uploads your changes. If the file has changed on the server in the meantime, Leli asks first: keep
+  both, replace it or don't upload.
+- **Permissions, in plain words.** Choose Permissions… in a file's right-click menu, then tick boxes or type a number such
+  as 744. What does this mean? explains what the file's owner, its group and everyone else can do with it, with their real
+  names. For a folder, you can include everything inside.
+- **Resume after a lost connection.** An interrupted transfer keeps what it already copied. Click Resume and it goes on from
+  there. This works until you close the files panel.
+- **From one server to another.** Click This Mac above the left side and choose a second server, then copy between the two.
+  The files pass through your Mac without being saved there.
+- **A new home for downloads.** Leli's downloads and updates are now at
+  [gl.tst.wtf/thomas/leli-releases](https://gl.tst.wtf/thomas/leli-releases). Leli looks there by itself from this version on.
+- **Fix: −273 °C on virtual machines.** A virtual machine often has no temperature sensor. Leli now says so instead of showing
+  an impossible temperature.
+
 ## 2.5
 
 - **Files on your servers.** Choose Open SFTP in a server's right-click menu, or press ⌥⌘F, and its files open beside the
